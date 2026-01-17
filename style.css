@@ -137,6 +137,7 @@ body {
 .left {
   margin: 0;
   padding: 0;
+  padding-bottom: var(--spacing-05);
   width: 30%;
   justify-content: space-between;
   align-items: center;
@@ -171,6 +172,11 @@ body {
     max-width: 5rem;
     object-fit: contain;
   }
+}
+
+figcaption {
+  color: lightgrey;
+  font-size: var(--font-size-sm);
 }
 
 .cta {
