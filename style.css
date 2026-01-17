@@ -110,7 +110,6 @@ textarea:not([rows]) {
     Inter, Roboto, "Helvetica Neue", "Arial Nova", "Nimbus Sans", Arial,
     sans-serif;
   font-weight: normal;
-  border: solid 1px red;
 }
 
 body {
