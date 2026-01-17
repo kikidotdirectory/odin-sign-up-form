@@ -202,14 +202,14 @@ input {
   /* Prevent input from inheriting label styles, workaround to avoid bloating HTML */
   font-size: initial;
   color: initial;
-  border: 1px solid #ccc;
+  border: 0.75px solid #e5e7eb;
   padding: var(--spacing-03) var(--spacing-04);
   border-radius: var(--corner-sm);
   &:invalid {
     border-color: red;
   }
+  &:focus {
+    border-color: cornflowerblue;
+    box-shadow: rgba(0, 0, 0, 0.15) 0px 5px 10px;
+  }
 }
-
-/*input:invalid {
-  border: solid red 1px;
-}*/
