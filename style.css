@@ -177,7 +177,14 @@ form > * {
 
 form > button {
   display: block;
+  border: none;
   margin-bottom: var(--spacing-03) !important;
+
+  background-color: #596d48;
+  color: white;
+  padding: var(--spacing-03) var(--spacing-06);
+  border-radius: var(--corner-sm);
+  font-size: 0.9rem;
 }
 
 .sign-in {
