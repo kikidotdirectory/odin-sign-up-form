@@ -100,12 +100,14 @@ textarea:not([rows]) {
 }
 
 :root {
-  --space-xs: 0.25rem;
-  --space-sm: 0.5rem;
-  --space-m: 1rem;
-  --space-l: 1.5rem;
+  --spacing-02: 0.25rem;
+  --spacing-03: 0.5rem;
+  --spacing-04: 0.75rem;
+  --spacing-05: 1rem;
+  --spacing-06: 1.5rem;
   --font-size-sm: 0.8rem;
   --text-subtle: #757575;
+  --corner-sm: 4px;
 }
 
 * {
@@ -161,21 +163,21 @@ body {
 }
 
 .cta {
-  margin-left: var(--space-m);
-  padding-bottom: var(--space-l);
+  margin-left: var(--spacing-05);
+  padding-bottom: var(--spacing-06);
 }
 
 form {
-  padding: var(--space-m);
+  padding: var(--spacing-05);
 }
 
 form > * {
-  margin-bottom: var(--space-m);
+  margin-bottom: var(--spacing-05);
 }
 
 form > button {
   display: block;
-  margin-bottom: var(--space-sm) !important;
+  margin-bottom: var(--spacing-03) !important;
 }
 
 .sign-in {
@@ -184,7 +186,7 @@ form > button {
 
 .row {
   display: flex;
-  gap: var(--space-sm);
+  gap: var(--spacing-03);
 }
 
 label {
@@ -196,8 +198,18 @@ label {
 
 input {
   display: block;
-  margin-top: var(--space-xs);
+  margin-top: var(--spacing-02);
   /* Prevent input from inheriting label styles, workaround to avoid bloating HTML */
   font-size: initial;
   color: initial;
+  border: 1px solid #ccc;
+  padding: var(--spacing-03) var(--spacing-04);
+  border-radius: var(--corner-sm);
+  &:invalid {
+    border-color: red;
+  }
 }
+
+/*input:invalid {
+  border: solid red 1px;
+}*/
