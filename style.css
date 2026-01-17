@@ -100,10 +100,12 @@ textarea:not([rows]) {
 }
 
 :root {
+  --space-xs: 0.25rem;
   --space-sm: 0.5rem;
   --space-m: 1rem;
   --space-l: 1.5rem;
   --font-size-sm: 0.8rem;
+  --text-subtle: #757575;
 }
 
 * {
@@ -176,10 +178,6 @@ form > button {
   margin-bottom: var(--space-sm) !important;
 }
 
-label {
-  font-size: var(--font-size-sm);
-}
-
 .sign-in {
   display: block;
 }
@@ -189,6 +187,17 @@ label {
   gap: var(--space-sm);
 }
 
+label {
+  font-size: var(--font-size-sm);
+  color: var(--text-subtle);
+  /* omitting capitalization for readability as font does not support small caps */
+  /*text-transform: uppercase;*/
+}
+
 input {
   display: block;
+  margin-top: var(--space-xs);
+  /* Prevent input from inheriting label styles, workaround to avoid bloating HTML */
+  font-size: initial;
+  color: initial;
 }
