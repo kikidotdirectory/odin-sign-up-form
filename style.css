@@ -94,12 +94,22 @@ textarea:not([rows]) {
 }
 /* CSS reset end */
 
+@font-face {
+  font-family: "Norse Bold";
+  src: url("assets/Norse-Bold.otf") format("opentype");
+}
+
 :root {
   --space-2: 0.5rem;
   --space-4: 1rem;
   --space-6: 1.5rem;
 }
+
 * {
+  font-family:
+    Inter, Roboto, "Helvetica Neue", "Arial Nova", "Nimbus Sans", Arial,
+    sans-serif;
+  font-weight: normal;
   border: solid 1px red;
 }
 
