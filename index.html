@@ -1,4 +1,8 @@
 <!doctype html>
+<!--
+This project was done for The Odin Project as apart of the "Sign-up Form" project (https://www.theodinproject.com/lessons/node-path-intermediate-html-and-css-sign-up-form)
+Some deviations were made for usability and accessibility reasons which are documented in comments.
+-->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -12,7 +16,8 @@
         <img src="assets/odin-lined.png" alt="The head of Odin" />
         <h1>ODIN</h1>
       </div>
-      <figcaption>
+      <!--hide attribution from screen readers as it does not provide useful information. -->
+      <figcaption aria-hidden="true">
         Photo by
         <a href="https://unsplash.com/@haliewestphoto">Halie West</a> on
         <a
@@ -23,6 +28,7 @@
     </figure>
     <div class="panel right">
       <div class="cta">
+        <!-- Design file deviation: Text was moved to <p> to keep heading short for readability & accessibility. -->
         <h1>This is not a real online service!</h1>
         <p>
           You know you need something like this in your life to help you realize
@@ -62,6 +68,7 @@
             <input type="password" id="password-confirm" />
           </label>
         </div>
+        <!-- Design file deviation: Button and sign up were moved to be within the form to improve association between the two. -->
         <button>Create Account</button>
         <sub class="sign-in"
           >Already have an account? <a href="">Log in</a>
